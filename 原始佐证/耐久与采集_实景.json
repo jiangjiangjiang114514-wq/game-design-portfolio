@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "detail": "81",
+      "label": "真实五区块加载",
+      "ok": true
+    },
+    {
+      "detail": "surface:v48:1357911:404879123",
+      "label": "默认生成身份/存档归属保持",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "动态实体注册独立生命值",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "动态实体伤害累计且不按强静态物规则自动恢复",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "当前真实世界存在榛树",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "真实树批生成耐久目标",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "正式世界首次命中扣1耐久",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "正式世界耐久环显示",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "正式世界每秒回0.5",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "停止后续打继承恢复后的当前耐久",
+      "ok": true
+    },
+    {
+      "detail": "<null>",
+      "label": "正式世界恢复后渐隐清理",
+      "ok": true
+    }
+  ],
+  "failed": false
+}
